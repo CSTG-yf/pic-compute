@@ -1,5 +1,4 @@
-def main():
-    print("Hello from pic-train-model!")
+from src.main import main
 
 
 if __name__ == "__main__":

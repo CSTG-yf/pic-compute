@@ -5,6 +5,12 @@ build/
 dist/
 wheels/
 *.egg-info
+outputs/
+*.pth
+*.pt
+cla_pre.csv
+src/checkpoints/*
+!src/checkpoints/.gitkeep
 
 # Virtual environments
 .venv
